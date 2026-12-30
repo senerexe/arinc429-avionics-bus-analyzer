@@ -42,6 +42,9 @@ Tek bir 20 Hz paketinde ardışık 4 adet 32-bit ARINC 429 kelimesi (`Label 203 
 ### 3. Fiziksel Arıza Enjeksiyonu — `ATA 34-12-05 SSM = FAILURE WARNING (00)` & PFD Fail Flag
 ![ARINC 429 BITE Fault Active](docs/analyzer_bite_fault.jpg)
 
+### 4. Donanım Test Masası & Kablolama Diyagramı (ATA-34 WDM)
+![ATA 34 Hardware ARINC 429 Test Bench & WDM](docs/hardware_wdm_diagram.png)
+
 ---
 
 ## Kablolama Şeması (WDM — Arduino Uno / Nano / Mega)
